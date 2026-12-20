@@ -1,0 +1,17 @@
+{
+  "name": "AYUB SEYF — parollar seyfi",
+  "short_name": "AYUB SEYF",
+  "description": "Shaxsiy parollar seyfi. Hammasi qurilmada AES-256 bilan shifrlanadi.",
+  "lang": "uz",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#06281A",
+  "theme_color": "#06281A",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
